@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vereniging voor Investeringstoetsing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    #siteLoader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: linear-gradient(160deg, #05091a 0%, #09142b 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 1s cubic-bezier(0.76, 0, 0.24, 1);
+      cursor: pointer;
+    }
+    #siteLoader.done {
+      transform: translateY(-100%);
+      pointer-events: none;
+    }
+    @keyframes loaderVviIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .loader-vvi {
+      font-family: 'Inter', -apple-system, sans-serif;
+      font-size: clamp(5rem, 13vw, 9rem);
+      font-weight: 800;
+      letter-spacing: 22px;
+      color: white;
+      line-height: 1;
+      display: block;
+      text-align: center;
+      animation: loaderVviIn 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+    .loader-sub {
+      display: block;
+      text-align: center;
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0);
+      margin-top: 16px;
+      transition: color 0.7s ease 0.25s;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    #siteLoader.active .loader-sub { color: rgba(255,255,255,0.28); }
+    .loader-bar-wrap {
+      width: 160px;
+      height: 1px;
+      background: rgba(255,255,255,0.07);
+      margin: 36px auto 0;
+      overflow: hidden;
+      border-radius: 1px;
+    }
+    .loader-bar {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, #1C3C7E, #9B1C28);
+      transition: width 0.9s cubic-bezier(0.25, 0.1, 0.25, 1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #siteLoader { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="siteLoader" aria-hidden="true">
+    <div>
+      <span class="loader-vvi" id="loaderVVI">VVI</span>
+      <span class="loader-sub">Vereniging voor Investeringstoetsing</span>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loaderBar"></div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/logo.png" alt="Vereniging voor Investeringstoetsing">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Homepage</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="over-vvi.html">Over VVI</a></li>
+        <li><a href="lidmaatschap.html">Lidmaatschap</a></li>
+        <li><a href="nieuwsberichten.html">Nieuwsberichten</a></li>
+        <li><a href="http://leden.verenigingvoorinvesteringstoetsing.nl" class="nav-cta">Mijn VVI</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile">
+    <a href="index.html">Homepage</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="over-vvi.html">Over VVI</a>
+    <a href="lidmaatschap.html">Lidmaatschap</a>
+    <a href="nieuwsberichten.html">Nieuwsberichten</a>
+    <a href="http://leden.verenigingvoorinvesteringstoetsing.nl">Mijn VVI</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-slides">
+      <div class="hero-slide" style="background-image:url('assets/hero1.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('assets/hero2.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('assets/hero3.jpg')"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Advocatuur · Academie · Bedrijfsleven · Overheid</div>
+      <h1>Welkom bij vereniging voor investeringstoetsing</h1>
+      <p>Discuseer over de laatste ontwikkelingen rondom stelsel van investeringstoetsing. Ontmoetingen in informele setting.</p>
+      <a href="lidmaatschap.html" class="btn btn-primary">Lid worden? Meld je snel aan</a>
+    </div>
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- WELKOM -->
+  <section class="section-dark">
+    <div class="container">
+      <div class="section-header fade-in" style="max-width:780px">
+        <h2 class="section-title">Welkom</h2>
+        <p class="section-subtitle">De vereniging die is opgericht met als doel het bestuderen van regelgeving inzake investeringstoetsing en het uitwisselen van (praktijk)ervaring op dit gebied, het bijdragen aan de ontwikkeling van investeringstoetsing en het bevorderen van de bekendheid van investeringstoetsing.</p>
+        <p class="section-subtitle mt-16">Veel plezier!</p>
+        <div class="welkom-topics">
+          <span class="welkom-topic">Wet Vifo</span>
+          <span class="welkom-topic">FDI-screening</span>
+          <span class="welkom-topic">Economische veiligheid</span>
+          <span class="welkom-topic">EU-recht</span>
+          <span class="welkom-topic">WTO-recht</span>
+          <span class="welkom-topic">Exportcontrole</span>
+          <span class="welkom-topic">Kennisveiligheid</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NIEUWSBERICHTEN -->
+  <section class="section-alt">
+    <div class="container">
+      <div class="section-header section-header-center fade-in">
+        <h2 class="section-title">Nieuwsberichten</h2>
+      </div>
+      <div id="homepage-news" class="cards-grid"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-strip">
+    <div class="container">
+      <h2 class="fade-in">Lid worden?</h2>
+      <p class="fade-in fade-in-delay-1">Meld je nu als lid – krijg toegang tot de leukste en interessantste bijeenkomsten over investeringstoetsing!</p>
+      <a href="lidmaatschap.html" class="btn btn-white fade-in fade-in-delay-2">Meld je aan!</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Vereniging voor Investeringstoetsing</div>
+        </div>
+        <div class="footer-col">
+          <ul>
+            <li><a href="index.html">Homepage</a></li>
+            <li><a href="agenda.html">Agenda</a></li>
+            <li><a href="over-vvi.html">Over VVI</a></li>
+            <li><a href="lidmaatschap.html">Lidmaatschap</a></li>
+            <li><a href="nieuwsberichten.html">Nieuwsberichten</a></li>
+            <li><a href="http://leden.verenigingvoorinvesteringstoetsing.nl">Mijn VVI</a></li>
+          </ul>
+        </div>
+        <div class="footer-col"></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/content.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

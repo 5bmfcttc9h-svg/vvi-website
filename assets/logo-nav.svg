@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 52" fill="none">
+  <!-- V shape: clean solid geometry, navy -->
+  <path d="M0 2 L10 2 L26 40 L42 2 L52 2 L29 50 L23 50 Z" fill="#1C3C7E"/>
+
+  <!-- Keyhole overlaid on V tip — logo crimson -->
+  <circle cx="26" cy="28" r="9" fill="#9B1C28"/>
+  <!-- Keyhole hole (white) -->
+  <circle cx="26" cy="24.5" r="3.8" fill="white"/>
+  <!-- Keyhole stem (white) -->
+  <rect x="23.2" y="27" width="5.6" height="9" rx="0.8" fill="white"/>
+
+  <!-- I shape — navy, with serifs -->
+  <rect x="62" y="2" width="22" height="6" rx="2" fill="#1C3C7E"/>
+  <rect x="69" y="8" width="8" height="30" fill="#1C3C7E"/>
+  <rect x="62" y="44" width="22" height="6" rx="2" fill="#1C3C7E"/>
+
+  <!-- Diagonal crimson accent on I (echoes original logo's red bars) -->
+  <line x1="62" y1="13" x2="84" y2="39" stroke="#9B1C28" stroke-width="3" stroke-linecap="round"/>
+</svg>
